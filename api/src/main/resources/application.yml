@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/java_auth_db
+    username: postgres
+    password: senha123
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+server:
+  port: 8080
+
+app:
+  jwt:
+    secret: ukrl6Um/Y8SLZtWgmuQIzfslDDgup7vF9tdaG3ivkOVR3ErECzv18vUI4Df8QaUscMrgULhZkHsLeUcylM9Iag==
+    expiration: 86400000
