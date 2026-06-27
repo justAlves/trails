@@ -1,11 +1,22 @@
 spring:
+  security:
+    oauth2:
+      client:
+        registration:
+          google:
+            client-id: 475835292364-dppa3n0lq39rt1va15s7bjolmlkqc335.apps.googleusercontent.com
+            client-secret: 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
+            scope: email, profile
   datasource:
     url: jdbc:postgresql://localhost:5432/java_auth_db
     username: postgres
     password: senha123
+  flyway:
+    enabled: false
+    locations: classpath:db/migration
   jpa:
     hibernate:
-      ddl-auto: update
+      ddl-auto: none
     show-sql: true
 
 server:

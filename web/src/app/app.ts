@@ -1,12 +1,11 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-
+import { NgxSonnerToaster } from 'ngx-sonner';
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, NgxSonnerToaster],
   templateUrl: './app.html',
+  standalone: true,
   styleUrl: './app.scss'
 })
-export class App {
-  protected readonly title = signal('web');
-}
+export class App {}

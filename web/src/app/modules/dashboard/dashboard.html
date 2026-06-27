@@ -1,0 +1,11 @@
+<main class="min-h-screen w-full flex flex-col justify-center items-center">
+    @if (isLoading() && !user()) {
+        <p>Carregando Dados</p>
+    }@else{
+        <p>{{user()?.name}}</p>
+        <p>{{user()?.email}}</p>
+        <button (click)="handleLogout()">
+            Sair da conta
+        </button>
+    }
+</main>

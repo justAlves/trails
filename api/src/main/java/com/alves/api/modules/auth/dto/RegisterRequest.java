@@ -1,5 +1,6 @@
 package com.alves.api.modules.auth.dto;
 
+import com.alves.api.modules.user.Role;
 import com.alves.api.modules.user.User;
 import com.alves.api.shared.util.StrongPassword;
 import jakarta.validation.constraints.Email;
@@ -15,6 +16,7 @@ public record RegisterRequest(
         user.setName(this.name());
         user.setEmail(this.email());
         user.setPassword(hashPassword);
+        user.setRole(Role.USER);
         return user;
     }
 }
